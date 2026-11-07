@@ -207,6 +207,35 @@ I use Claude Code daily and treat AI-generated code as a draft, not a finished p
   ],
   projects: [
     {
+      title: "PH Energy Rates: Open Electricity Price Data",
+      href: "https://github.com/redKath/ph-energy-rates",
+      dates: "November 2026 - current",
+      active: true,
+      description:
+        "Prototype open dataset of Philippine electricity rates per kWh by utility and month, built as a proposal for the BetterGovPH Fellowship Energy challenge. Collects rates from three utilities in three source formats (a web table, a text PDF, and scanned PDFs read with OCR) and stores 134 monthly rates, each with its source URL, fetch time, and SHA-256. Cross-checks reject misread values: components must add up to the printed total, and a month-over-month jump above 30% is flagged for review. Served through a documented FastAPI REST API with CSV and JSON exports. Covered by 111 automated tests, with mypy, ruff, and GitHub Actions. Runs locally; not deployed. Built with Claude Code.",
+      technologies: [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "Alembic",
+        "Docker",
+        "pytest",
+        "MyPy",
+        "GitHub Actions",
+        "Claude Code",
+      ],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/redKath/ph-energy-rates",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "ph-energy-rates-website.png",
+      video: ""
+    },
+    {
       title: "AeroTrack - Live Flight Tracking",
       href: "https://aerotrack-9z4c.vercel.app/",
       dates: "November 2025 - current",
