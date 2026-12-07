@@ -16,7 +16,7 @@ export const DATA = {
   summary:
     `I've spent ${years}+ years building web apps as a Full-Stack Software Developer, using Python and JavaScript. With a background in Computer Engineering and a major in Data Science, I'm equally at home coding and crunching numbers.
 
-I use Claude Code daily and treat AI-generated code as a draft, not a finished product. I built custom Claude Code skills (\`/map\`, \`/trace\`, \`/critique\`) that make me map the system, trace the logic, and critique generated code before I accept it. I verify by reading every diff, testing against real inputs and edge cases, and checking behavior in the running app.`,
+I use Claude Code daily as an engineering tool and treat AI-generated code as a draft, not a finished product. I verify every change by reading diffs carefully, testing against real inputs and edge cases, and checking behavior in the running app.`,
   avatarUrl: "me.png",
   skills: [
     "Accessibility Testing (axe)",
@@ -120,7 +120,7 @@ I use Claude Code daily and treat AI-generated code as a draft, not a finished p
       start: "May 2026",
       end: "Present",
       description:
-        "Build internal web tools and backend services, including a Python admin panel for live network status monitoring and PHP 8.5 call-control integrations with FreeSWITCH over the Event Socket Layer. Develop front-end features in TypeScript, React, and Vite, work with MySQL and SQL Server, and debug authentication, TLS, and connectivity issues across Linux and Windows Server.",
+        "Build internal web tools and backend services, including a Python admin panel for live network status monitoring and PHP 8.5 call-control integrations with FreeSWITCH over the Event Socket Layer. Develop front-end features in JavaScript, React, and Vite, work with MySQL and SQL Server, and debug authentication, TLS, and connectivity issues across Linux and Windows Server.",
     },
     {
       company: "Inbound Found",
@@ -132,7 +132,7 @@ I use Claude Code daily and treat AI-generated code as a draft, not a finished p
       start: "Feb 2026",
       end: "May 2026",
       description:
-        "Delivered AI SaaS pilots for enterprise clients across engineering, evals, QA, and production support.",
+        "Contributed to engineering, QA, and production support for short-term client AI pilot projects.",
     },
     {
       company: "Maptasy Sports",
