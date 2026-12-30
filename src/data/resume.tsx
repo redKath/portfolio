@@ -113,7 +113,7 @@ I use Claude Code daily as an engineering tool and treat AI-generated code as a 
     {
       company: "ITAS Solutions",
       href: "https://itas-solutions.com/",
-      badges: ['Full-time'],
+      badges: [],
       location: "Remote",
       title: "Full-Stack Software Developer",
       logoUrl: "ITAS-LOGO.png",
@@ -233,41 +233,6 @@ I use Claude Code daily as an engineering tool and treat AI-generated code as a 
         },
       ],
       image: "ph-energy-rates-website.png",
-      video: ""
-    },
-    {
-      title: "AeroTrack - Live Flight Tracking",
-      href: "https://aerotrack-9z4c.vercel.app/",
-      dates: "November 2025 - current",
-      active: true,
-      description:
-        "Real-time flight tracking web app with interactive maps. Built with React, TypeScript, Socket.IO & OpenSky Network API. Features live aircraft positions, detailed flight info, and mobile-responsive design. Built with Claude Code. I reviewed every diff, tested against live OpenSky data and edge cases, and fixed issues the generated code missed, such as outdated OpenSky API endpoints and query parameters, which I checked against the current API docs and corrected. Live data depends on the OpenSky Network API, which may limit requests from cloud-hosted servers, so flights may not always appear on the live demo.",
-      technologies: [
-        "React.js",
-        "Typescript",
-        "Express.js",
-        "Render",
-        "Node.js",
-        "Vercel",
-        "Socket.io",
-        "TailwindCSS",
-        "OpenSky Network API",
-        "Leaflet.js",
-        "Claude Code",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://aerotrack-9z4c.vercel.app/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/redKath/aerotrack",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "aerotrack-website.png",
       video: ""
     },
     {
